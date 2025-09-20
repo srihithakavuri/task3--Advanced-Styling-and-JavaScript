@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Quiz & Carousel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎯 Fun Quiz & Image Carousel</h1>
+  </header>
+
+  <main class="container">
+    <!-- Quiz Section -->
+    <section class="quiz">
+      <h2>Quick Quiz</h2>
+      <div id="quiz-container"></div>
+      <button id="submit-quiz">Submit Quiz</button>
+      <p id="quiz-result"></p>
+    </section>
+
+    <!-- Carousel + Joke Section -->
+    <section class="carousel-joke">
+      <h2>Image Carousel</h2>
+      <div class="carousel">
+        <button class="prev">⟨</button>
+        <img id="carousel-image" src="https://picsum.photos/500/300?random=1" alt="carousel"/>
+        <button class="next">⟩</button>
+      </div>
+      <h2>😂 Random Joke</h2>
+      <p id="joke">Click button to load a joke!</p>
+      <button id="get-joke">Get New Joke</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by You 🚀 | Internship Submission</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
